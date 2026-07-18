@@ -1,0 +1,68 @@
+.filter-bar{
+    background:#1b1b25;
+    border:1px solid #303043;
+    border-radius:18px;
+    padding:28px;
+    margin-top:30px;
+}
+
+.filter-title{
+    font-size:13px;
+    color:#9ca3af;
+    letter-spacing:1px;
+    margin-bottom:14px;
+}
+
+.filter-options{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:22px;
+}
+
+.filter-btn{
+    background:transparent;
+    border:1px solid #404056;
+    color:#d4d4d8;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+.filter-btn:hover{
+    border-color:#f97316;
+}
+
+.filter-btn.active{
+    background:#f97316;
+    border-color:#f97316;
+    color:#fff;
+}
+
+.search-box{
+    display:flex;
+    gap:5px;
+}
+
+.search-input{
+    flex:1;
+    background:#111114;
+    border:1px solid #404056;
+    color:#fff;
+    padding:14px 18px;
+    border-radius:12px;
+}
+
+.search-input:focus{
+    border-color:#f97316;
+}
+
+.search-btn{
+    background:#f97316;
+    color:#fff;
+    padding:0 28px;
+    border-radius:12px;
+}
+
+.search-btn:hover{
+    background:#ea580c;
+}

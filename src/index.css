@@ -1,0 +1,109 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Inter,Segoe UI,sans-serif;
+    background:#111114;
+    color:#fff;
+}
+
+#root{
+    min-height:100vh;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    cursor:pointer;
+    font:inherit;
+    border:none;
+    outline:none;
+    transition:.25s;
+}
+
+input{
+    font:inherit;
+    outline:none;
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+.page{
+    width:1200px;
+    max-width:95%;
+    margin:0 auto;
+    padding:35px 0;
+}
+
+.card{
+    background:#1d1d27;
+    border:1px solid #313145;
+    border-radius:18px;
+}
+
+.btn{
+    padding:12px 24px;
+    border-radius:12px;
+    background:#f97316;
+    color:#fff;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#ea580c;
+}
+
+.outline-btn{
+    padding:12px 24px;
+    border-radius:12px;
+    background:transparent;
+    border:1px solid #34344a;
+    color:#d6d6e7;
+}
+
+.outline-btn:hover{
+    border-color:#f97316;
+    color:#fff;
+}
+
+input{
+    background:#111118;
+    border:1px solid #34344a;
+    color:#fff;
+    border-radius:12px;
+    padding:14px 18px;
+}
+
+input:focus{
+    border-color:#f97316;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#18181f;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#44445f;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#66668a;
+}

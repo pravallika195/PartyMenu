@@ -1,0 +1,150 @@
+.details-page{
+    width:1100px;
+    max-width:95%;
+    margin:30px auto 50px;
+}
+
+.details-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.details-actions{
+    display:flex;
+    gap:14px;
+}
+
+.back-btn,
+.saved-link
+{
+    padding:12px 20px;
+    border:1px solid #323247;
+    border-radius:14px;
+    background:#17171f;
+    color:#d7d7e6;
+    font-size:12px;
+    transition:.25s;
+}
+
+.saved-link:hover{
+    border-color:#f97316;
+    color:#fff;
+}
+
+.saved-btn{
+    padding:12px 20px;
+    border-radius:14px;
+    background:#f97316;
+    border:1px solid #f97316;
+    color:#fff;
+    font-size:12px;
+    transition:.25s;
+}
+
+.saved-btn:hover{
+    background:#ea580c;
+}
+
+.saved-btn.active{
+    background:transparent;
+    color:#34d399;
+    border:1px solid #34d399;
+}
+
+.details-card{
+    display:grid;
+    grid-template-columns:430px 1fr;
+    gap:30px;
+    align-items:start;
+    margin-bottom:30px;
+}
+.details-image{
+    position:relative;
+}
+
+.details-image img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:18px;
+}
+
+.details-content{
+    padding-top:18px;
+}
+
+.details-badges{
+    display:flex;
+    gap:10px;
+    margin-bottom:18px;
+}
+
+.category{
+    background:#4b2d14;
+    color:#f59e0b;
+    padding:6px 14px;
+    border-radius:18px;
+    font-size:10px;
+    font-weight:600;
+}
+
+.details-content h1{
+    font-size:30px;
+    margin:10px 0 16px;
+}
+
+.servings{
+    color:#9ca3af;
+    margin-bottom:22px;
+    font-size:12px;
+}
+
+.description{
+    color:#9ca3af;
+    font-size:15px;
+    line-height:1.8;
+}
+
+
+.details-content h2{
+    margin-top:55px;
+    margin-bottom:20px;
+    font-size:25px;
+}
+
+
+.ingredients-section{
+    width:100%;
+    margin-top:40px;
+}
+
+.ingredients-section h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.ingredients{
+    width:100%;
+    list-style:none;
+    background:#1d1d28;
+    border:1px solid #313145;
+    border-radius:18px;
+    padding:30px;
+}
+
+.ingredients li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 22px;
+    background:#111114;
+    border:1px solid #313145;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.ingredients li:last-child{
+    margin-bottom:0;
+}
