@@ -11,7 +11,7 @@ const SavedDetails=()=>{
             <div className="saved-header">
                 <div>
                     <h1 className="saved-title">Saved Recipes</h1>
-                    <p className="saved-count">{savedRecipes.length} recipes saved</p>
+                    <p className="items-count">{savedRecipes.length} recipes saved</p>
                 </div>
 
                 <Link to="/" className="back-btn">Back to Menu</Link>
